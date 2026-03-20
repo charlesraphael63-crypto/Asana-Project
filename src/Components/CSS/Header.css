@@ -1,0 +1,69 @@
+.mainHead {
+    width: 100%;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    .menuHead {
+        width: 90%;
+        height: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        .navBar {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            width: 50%;
+            height: 100%;
+            .mainList {
+                list-style: none;
+                font-family: "TWK Lausanne", "Helvetica Neue", Helvetica, sans-serif;
+                font-size: 15px;
+                font-weight: 550;
+                display: flex;
+                gap: 2rem;
+                .list {
+                    color: rgb(110, 110, 110);
+                }
+            }
+        }
+        .navSid {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            width: 50%;
+            height: 100%;
+            justify-content: flex-end;
+            .life {
+                width: 22px;
+            }
+            .mainList {
+                list-style: none;
+                font-family: "TWK Lausanne", "Helvetica Neue", Helvetica, sans-serif;
+                font-size: 15px;
+                font-weight: 550;
+                display: flex;
+                gap: 2rem;
+                .list {
+                    color: rgb(110, 110, 110);
+                }
+            }
+            .btn {
+                width: 20%;
+                height: 55%;
+                background-color: black;
+                color: white;
+                border: none;
+                border-radius: 2rem;
+                font-size: 15px;
+                font-weight: 550;
+            }
+        }
+    }
+}
+.list:hover {
+    color: black;
+}
+.btn:hover {
+    background-color: rgb(110, 110, 110);
+}

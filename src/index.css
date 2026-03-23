@@ -3,3 +3,14 @@
   margin: 0;
   box-sizing: border-box;
 }
+
+:root {
+  --primaryColor: black;
+  --secondaryColor: #690031;
+  --sideColor: #FFEAEC;
+  --background: #FFFFFF;
+  --bgSideColor: #CBEFFF;
+  --undeBoxColor: #911C51;
+  --textColor: #747474;
+  --buttonPart: #E7E7E7;
+}

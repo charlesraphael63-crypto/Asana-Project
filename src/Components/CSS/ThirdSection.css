@@ -1,0 +1,127 @@
+.topSection {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    .wrapper {
+        width: 90%;
+        height: 33%;
+        border: solid silver 0.5px;
+        border-radius: 15px;
+        display: flex;
+        gap: 3rem;
+        padding: 1rem;
+        justify-content: space-between;
+        align-items: center;
+        .side {
+            width: 22%;
+            height: 100%;
+        }
+        .midSection {
+            width: 50%;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            h3 {
+                font-family: "TWK Lausanne", "Helvetica Neue", Helvetica, sans-serif;
+                font-size: 27px;
+                font-weight: 500;
+                line-height: 28.8px;
+                color: rgb(13, 13, 13);
+            }
+            span {
+                font-family: "TWK Lausanne", "Helvetica Neue", Helvetica, sans-serif;
+                font-size: 18px;
+                font-weight: 400;
+                line-height: 24px;
+                color: rgb(61, 61, 61);
+            }
+        }
+        .button {
+            width: 20%;
+            height: 100%;
+            display: flex;
+            justify-content: flex-end;
+            .btn {
+                width: 90%;
+                height: 35%;
+                border: none;
+                border-radius: 7rem;
+                background-color: var(--primaryColor);
+                color: var(--background);
+                font-family: "TWK Lausanne", "Helvetica Neue", Helvetica, sans-serif;
+                font-size: 15px;
+                font-weight: 600;
+                line-height: 24px;
+            }
+        }
+    }
+}
+
+.botSection {
+    width: 80%;
+    height: 60vh;
+    margin-left: 7rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    h1 {
+        font-family: "Ghost", "Helvetica Neue", Helvetica, sans-serif;
+        font-size: 65px;
+        font-weight: 500;
+        line-height: 60px;
+        color: rgb(13, 13, 13);
+    }
+    p {
+        font-family: "TWK Lausanne", "Helvetica Neue", Helvetica, sans-serif;
+        font-size: 24px;
+        font-weight: 400;
+        line-height: 30px;
+        color: rgb(13, 13, 13);
+    }
+    .btn1 {
+        font-family: "TWK Lausanne", "Helvetica Neue", Helvetica, sans-serif;
+        font-size: 20px;
+        font-weight: 500;
+        line-height: 30px;
+        width: 20%;
+        height: 18%;
+        border: none;
+        border-radius: 7rem;
+        background-color: var(--primaryColor);
+        color: var(--background);
+    }
+}
+
+.bottomSect {
+    width: 100%;
+    height: 70vh;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    margin-bottom: 4rem;
+    .top {
+        width: 98%;
+        height: 40%;
+        display: flex;
+        gap: 15px;
+    }
+    .bottom {
+        width: 98%;
+        height: 40%;
+        display: flex;
+        gap: 15px;
+    }
+    .wrap1 {
+        width: 25%;
+        height: 100%;
+        border: solid silver 0.5px;
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+}

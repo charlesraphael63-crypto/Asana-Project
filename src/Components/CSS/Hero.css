@@ -1,0 +1,83 @@
+.mainHero {
+    width: 100%;
+    height: 170vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    .menuHero { 
+        text-align: center;
+        padding-top: 5rem;
+        width: 90%;
+        height: 40%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        gap: 20px;
+        h2 {
+            font-family: Ghost, "Helvetica Neue", Helvetica, sans-serif;
+            font-size: 72px;
+            font-weight: 500;
+            line-height: 72px;
+            color: rgb(13, 13, 13);
+        }
+        p {
+            font-family: "TWK Lausanne", "Helvetica Neue", Helvetica, sans-serif;
+            font-size: 20px;
+            font-weight: 300;
+            line-height: 30px;
+            color: rgb(13, 13, 13);
+        }
+        .wrap {
+            width: 100%;
+            height: 27%;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+        .btn {
+            width: 15%;
+            height: 100%;
+            background-color: var(--primaryColor);
+            color: var(--background);
+            border: none;
+            border-radius: 2rem;
+            font-size: 17px;
+            font-weight: 550;
+            cursor: pointer;
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+        .btn:hover {
+            background-color: var(--textColor);
+        }
+        .btn1 {
+            width: 15%;
+            height: 100%;
+            border: solid black 1px;
+            background-color: var(--background);
+            border: none;
+            border-radius: 2rem;
+            font-size: 17px;
+            font-weight: 550;
+            cursor: pointer;
+            border: solid black 1px;
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+    }
+    .imgCont {
+        width: 100%;
+        height: 70%;
+        display: flex;
+        align-items: flex-end;
+        justify-content: center;
+        margin: 3rem;
+    } 
+    .imgVid {
+        width: 90%;
+        height: 100%;
+        border: none;
+        border-radius: 20px;
+    }
+}

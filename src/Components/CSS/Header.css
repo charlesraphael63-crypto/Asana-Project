@@ -1,8 +1,10 @@
 .mainHead {
     width: 100%;
-    height: 70px;
+    height: 57px;
     display: flex;
     justify-content: center;
+    position: fixed;
+    background-color: var(--background);
     .menuHead {
         width: 90%;
         height: 100%;
@@ -23,7 +25,11 @@
                 display: flex;
                 gap: 2rem;
                 .list {
-                    color: rgb(110, 110, 110);
+                    color: var(--textColor);
+                    cursor: pointer;
+                }
+                .list:hover {
+                    color: var(--primaryColor);
                 }
             }
         }
@@ -45,25 +51,28 @@
                 display: flex;
                 gap: 2rem;
                 .list {
-                    color: rgb(110, 110, 110);
+                    color: var(--textColor);
+                    cursor: pointer;
+                }
+                .list:hover {
+                    color: var(--primaryColor);
                 }
             }
             .btn {
                 width: 20%;
-                height: 55%;
-                background-color: black;
-                color: white;
+                height: 65%;
+                background-color: var(--primaryColor);
+                color: var(--background);
                 border: none;
                 border-radius: 2rem;
                 font-size: 15px;
                 font-weight: 550;
+                cursor: pointer;
+            }
+            .btn:hover {
+                background-color: var(--textColor);
             }
         }
     }
 }
-.list:hover {
-    color: black;
-}
-.btn:hover {
-    background-color: rgb(110, 110, 110);
-}
+
